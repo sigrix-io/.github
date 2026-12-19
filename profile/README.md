@@ -7,11 +7,11 @@
 
 ## The marketplace for vetted AI tools
 
-**Buy an AI agent, prompt, skill, persona or assistant once — then run it in the AI tools you already use.**
+**Skills for Claude Code, Codex and the API, each read by a person and scanned before it goes live.**
 
-Independent creators publish prompts, personas, skills, assistants and agents. We test every listing before it goes live — so the person at the keyboard spends time using AI, not debugging it.
+Independent creators publish skills, prompts, personas, assistants and agents. Some skills are free: add one to your library in one click, then install it from its page.
 
-**[Browse the marketplace →](https://sigrix.io/marketplace)**  ·  [Publish a listing](https://sigrix.io/publish)  ·  [Sell on Sigrix](https://sigrix.io/sell)
+**[Browse free skills →](https://sigrix.io/marketplace?type=skill&price=free)**  ·  [Browse everything](https://sigrix.io/marketplace)  ·  [Sell on Sigrix](https://sigrix.io/sell)
 
 ---
 
