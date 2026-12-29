@@ -9,7 +9,7 @@
 
 **Skills for Claude Code, Codex and the API, each read by a person and scanned before it goes live.**
 
-Independent creators publish skills, prompts, personas, assistants and agents. Some skills are free: add one to your library in one click, then install it from its page.
+Independent creators publish skills, prompts, personas, assistants and agents. Some skills are free: add one to your library in one click, then install it from its page. Run text prompts and personas right on Sigrix.
 
 **[Browse free skills →](https://sigrix.io/marketplace?type=skill&price=free)**  ·  [Browse everything](https://sigrix.io/marketplace)  ·  [Sell on Sigrix](https://sigrix.io/sell)
 
